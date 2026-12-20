@@ -104,6 +104,7 @@ Custom AI "personalities with a purpose" for Copilot Chat and MCP. They’re all
 | [`logfather`](./agents/logfather.agent.md) | [![Status: Draft (pink badge)](https://img.shields.io/badge/status-draft-F72585.svg)](./docs/agents/logfather-docs.md) | Secure, structured log enforcement with swagger and severity | Works alone or paired with `logging-best-practices` |
 | [`instructionalist`](./agents/instructionalist.agent.md) | [![Status: Tweak (orange badge)](https://img.shields.io/badge/status-tweak-FB5607.svg)](./docs/agents/instructionalist-docs.md) | Interactive, section-driven repo instructions wizard with a detective vibe | Section metadata built-in; fun mode available |
 | [`Principal Pragmatist`](./agents/pragmatist.agent.md) | [![Status: Draft (pink badge)](https://img.shields.io/badge/status-draft-F72585.svg)](./docs/agents/pragmatist-docs.md) | Configure Copilot Chat to act as a senior-to-principal engineer 🧭: concise, pragmatic, humorous, and peer-level. Always considers all options 🔍, challenges when needed 🤝, and obeys instructions to the letter 🛠️. | This works for most everything *except* what I wrote it for. \[WIP] |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | macOS | - |
 
 > 🦄 Request several artifacts in one go to maximize each run. It may use extra GitHub Actions minutes, but you'll save on premium requests by reducing the total number of prompts.
 
